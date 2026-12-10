@@ -33,7 +33,7 @@ public class Student {
         return email;
     }
 
-    @OneToOne(mappedBy = "student")
+    @OneToOne(mappedBy = "student",cascade = CascadeType.PERSIST)
     private Profile profile;
 
     public Profile getProfile() {
