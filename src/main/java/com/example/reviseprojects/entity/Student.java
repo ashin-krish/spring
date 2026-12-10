@@ -42,6 +42,7 @@ public class Student {
 
     public void setProfile(Profile profile) {
         this.profile = profile;
+        profile.setStudent(this);
     }
 
     public void setEmail(String email) {
@@ -55,4 +56,5 @@ public class Student {
     public void setAge(int age) {
         this.age = age;
     }
+
 }

@@ -66,4 +66,5 @@ public class Profile {
     @OneToOne
     @JoinColumn(name = "std_id",unique = true)
     private Student student;
+
 }
