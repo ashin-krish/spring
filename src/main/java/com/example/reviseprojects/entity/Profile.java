@@ -58,10 +58,10 @@ public class Profile {
         return id;
     }
 
-    String phoneNum;
-    LocalDate dateOfBirth;
-    String address;
-    String gender;
+   private String phoneNum;
+   private LocalDate dateOfBirth;
+   private String address;
+   private String gender;
 
     @OneToOne
     @JoinColumn(name = "std_id",unique = true)

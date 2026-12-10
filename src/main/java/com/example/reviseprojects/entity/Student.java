@@ -17,9 +17,9 @@ public class Student {
         return id;
     }
 
-    String name;
-    String email;
-    int age;
+   private String name;
+   private String email;
+   private int age;
 
     public String getName() {
         return name;
