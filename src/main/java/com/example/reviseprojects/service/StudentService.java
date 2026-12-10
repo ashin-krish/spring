@@ -16,6 +16,6 @@ public class StudentService
 
     public Student registerStudent(Student student)
     {
-        studentRepository.save(student);
+       return studentRepository.save(student);
     }
 }
