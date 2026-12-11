@@ -1,6 +1,7 @@
 package com.example.reviseprojects.entity;
 
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
@@ -23,6 +24,7 @@ public class Courses {
     int duration;
     BigDecimal fees;
 
+    @JsonBackReference
     @ManyToOne()
     @JoinColumn(name = "dept_id")
     Department department;
@@ -58,4 +60,8 @@ public class Courses {
     public void setDepartment(Department department) {
         this.department = department;
     }
+
+
+
+
 }

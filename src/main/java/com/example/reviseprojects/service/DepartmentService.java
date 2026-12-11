@@ -1,8 +1,11 @@
 package com.example.reviseprojects.service;
 
+import com.example.reviseprojects.entity.Courses;
 import com.example.reviseprojects.entity.Department;
 import com.example.reviseprojects.repository.DepartmentRepo;
 import org.springframework.stereotype.Service;
+
+import java.util.Optional;
 
 @Service
 public class DepartmentService
@@ -16,6 +19,19 @@ public class DepartmentService
 
     public Department saveDepartment(Department department)
     {
+        for (Courses courses : department.getCourses())
+        {
+            courses.setDepartment(department);
+        }
         return departmentRepo.save(department);
     }
+
+    public Department findDeptById(Long id)
+    {
+        Optional<Department> department = departmentRepo.findById(id);
+
+        return department.get();
+    }
+
+
 }
