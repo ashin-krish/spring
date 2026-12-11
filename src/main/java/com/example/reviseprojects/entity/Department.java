@@ -23,7 +23,7 @@ public class Department
     String name;
     String location;
 
-    @OneToMany(mappedBy = "courses",cascade = CascadeType.PERSIST)
+    @OneToMany(mappedBy = "department",cascade = CascadeType.PERSIST)
     private List<Courses> courses;
 
 
