@@ -28,10 +28,12 @@ public class DepartmentService
 
     public Department findDeptById(Long id)
     {
-        Optional<Department> department = departmentRepo.findById(id);
+        Department department = departmentRepo.findById(id).orElseThrow(() -> new RuntimeException("No such element"));
 
-        return department.get();
+        return department;
     }
+
+
 
 
 }
