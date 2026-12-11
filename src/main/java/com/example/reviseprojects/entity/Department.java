@@ -27,5 +27,10 @@ public class Department
     private List<Courses> courses;
 
 
+    public void addCourse(Courses course) {
+        courses.add(course);
+        course.setDepartment(this);
+    }
+
 
 }
